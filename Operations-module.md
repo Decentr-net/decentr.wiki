@@ -1,5 +1,5 @@
-## PDV 
-Personal Data Value.
+## Operations 
+Operations module: reset account and distribute PDV rewards.
 
 #### CLI
 ```shell
