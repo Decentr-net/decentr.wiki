@@ -1,5 +1,5 @@
 ## Operations 
-Operations module responsible for reseting account and PDV rewards distribution.
+Operations module is responsible for reseting account and PDV rewards distribution.
 
 #### CLI
 ```shell
