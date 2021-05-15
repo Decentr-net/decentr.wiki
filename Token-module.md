@@ -1,4 +1,4 @@
-## PDV Token
+## Token
 PDV tokens are assigned to the user as soon as they reveal their personal data. 
 There are no transactions, only query to get PDV token balance of the specific user.
 
